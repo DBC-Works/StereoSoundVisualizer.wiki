@@ -15,3 +15,7 @@ Movie gallery
 <iframe width="425" height="350" src="http://www.youtube-nocookie.com/embed/w_RRi6cuz0A?rel=0" frameborder="0" allowfullscreen="allowfullscreen">
 <p><a href="https://www.youtube.com/watch?v=w_RRi6cuz0A">Frozen Shore</a></p>
 </iframe>
+
+<iframe width="425" height="350" src="http://www.youtube-nocookie.com/embed/RvnCaH0VSoU?rel=0" frameborder="0" allowfullscreen="allowfullscreen">
+<p><a href="https://www.youtube.com/watch?v=RvnCaH0VSoU">Vigilance Activities</a></p>
+</iframe>
