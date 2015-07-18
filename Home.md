@@ -4,6 +4,10 @@ Welcome to the StereoSoundVisualizer wiki!
 Movie gallery
 -------------
 
+<iframe width="425" height="350" src="http://www.youtube-nocookie.com/embed/MYVKy9vELes?rel=0" frameborder="0" allowfullscreen="allowfullscreen">
+<p><a href="https://www.youtube.com/watch?v=MYVKy9vELes">Life Painful</a></p>
+</iframe>
+
 <iframe width="425" height="350" src="http://www.youtube-nocookie.com/embed/Cmy7UlQdkwY?rel=0" frameborder="0" allowfullscreen="allowfullscreen">
 <p><a href="https://www.youtube.com/watch?v=Cmy7UlQdkwY">Culvert</a></p>
 </iframe>
